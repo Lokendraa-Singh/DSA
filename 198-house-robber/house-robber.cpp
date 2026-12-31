@@ -6,8 +6,8 @@ public:
         vector<int> dp(n + 1);
 
         dp[0] = 0;
-        dp[1] = nums[0];
-
+        dp[1] = nums[0];      // first house
+ 
         for (int i = 2; i <= n; i++) {
 
             int steal = nums[i - 1] + dp[i - 2];
